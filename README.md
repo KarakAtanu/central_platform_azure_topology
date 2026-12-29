@@ -1,2 +1,2 @@
 # azure_topology
-This repository contains all the required bicep files and script files to provision different azure services which are required to create the azure topology for my simple ecommerce application.
+This is a central platform repository contains all the required bicep files and script files to provision different azure services which are required to create the azure topology for my simple ecommerce application.
