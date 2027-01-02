@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "resourceGroupName": {
+      "value": "rg-shelfwise-01"
+    },
+    "location": {
+      "value": "centralindia"
+    },
+    "managedIdentityName": {
+      "value": "mi-shelfwise-01"
+    },
+    "acrName": {
+      "value": "acrshelfwise01"
+    },
+    "acrReplicaLocation": {
+      "value": "centralindia"
+    },
+    "kvName": {
+      "value": "kv-shelfwise-01"
+    }
+  }
+}
